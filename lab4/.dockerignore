@@ -1,0 +1,15 @@
+.venv/
+venv/
+.git/
+.gitignore
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+screenshots/
+data/
+datasets/
+*.ipynb
+.ipynb_checkpoints/
+client.py
+README.md
